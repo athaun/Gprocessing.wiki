@@ -1,5 +1,5 @@
 ### Getting Started
-1. Setting up a project.
+1. [Setting up a project.](https://github.com/athaun/Gprocessing/wiki/Setting-up-a-new-project.)
 2. Creating a new scene
 3. Creating a new gameObject
 4. Adding sprites
